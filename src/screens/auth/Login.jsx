@@ -1,7 +1,6 @@
 import { View, Text, TouchableOpacity, TextInput, Image } from 'react-native';
 import React from 'react';
 import { useNavigation } from '@react-navigation/native';
-import ChatList from '../home/ChatList';
 
 const logo = require("../../assets/pictures/logo.png");
 
@@ -52,7 +51,7 @@ export default function Login() {
                 </View>
 
                 <TouchableOpacity className="bg-[#00B2FF] p-4 rounded-xl mt-2"
-                onPress ={() => navigation.navigate('ChatList')}>
+                onPress ={() => navigation.replace('MainApp')}>
                     <Text className="text-white font-bold text-center text-lg">Login</Text>
                 </TouchableOpacity> 
 
