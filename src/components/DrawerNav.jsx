@@ -39,7 +39,7 @@ export default function DrawerNav({ navigation }) {
                     <TouchableOpacity
                         className="flex-row items-center h-12 px-4 mb-5 rounded-xl"
                         activeOpacity={0.7}
-                        onPress={() => navigation.navigate('Message Requests')}
+                        onPress={() => navigation.navigate('Requests', { screen: 'MessageRequest'})}
                     >
                         <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
                             <MessageCircleMore size={22} color="#ffff" />
@@ -52,7 +52,7 @@ export default function DrawerNav({ navigation }) {
                     <TouchableOpacity
                         className="flex-row items-center h-12 px-4 mb-2 rounded-xl"
                         activeOpacity={0.7}
-                        onPress={() => console.log('Archive Pressed')}
+                        onPress={() => navigation.navigate('Archive')}
                     >
                         <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
                             <Archive size={22} color="#ffff" />
@@ -70,7 +70,7 @@ export default function DrawerNav({ navigation }) {
                 <TouchableOpacity
                     className="flex-row items-center h-12 px-4 mb-2 rounded-xl"
                     activeOpacity={0.7}
-                    onPress={() => navigation.navigate('Friend Requests')}
+                   onPress={() => navigation.navigate('Requests', { screen: 'FriendRequest'})}
                 >
                     <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
                         <Users size={22} color="#ffff" />

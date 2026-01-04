@@ -8,7 +8,7 @@ export default function MessageRequest({ navigation }) {
         <ScrollView className="h-screen bg-black px-3 pt-5" >
             
             <TouchableOpacity
-                onPress={() => navigation.goBack()}
+                 onPress={() => navigation.getParent()?.navigate('Home')} 
                 className="flex-row items-center mb-4"
                 activeOpacity={0.7}
             >
@@ -16,17 +16,14 @@ export default function MessageRequest({ navigation }) {
                 <Text className="text-white text-base ml-2">Back</Text>
             </TouchableOpacity>
 
-            {/* Page Title */}
             <Text className="text-white text-xl font-bold mb-2 text-center">
                 Message Requests
             </Text>
 
-            {/* Description */}
             <Text className="text-gray-400 text-sm mb-4 text-center">
                 Open a chat to get more info about who's messaging you. They won't know you've seen it until you reply.
             </Text>
 
-            {/* Messages */}
             <ListMessReq />
         </ScrollView>
     );

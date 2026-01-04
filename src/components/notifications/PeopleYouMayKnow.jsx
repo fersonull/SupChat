@@ -24,7 +24,7 @@ export default function PeopleYouMayKnow() {
                 className="w-14 h-14 rounded-full"
               />
               {person.isOnline && (
-                <View className="absolute bottom-0 right-0 w-4 h-4 bg-green-900 rounded-full border border-black" />
+                <View className="absolute bottom-0 right-0 w-4 h-4 bg-green-500 rounded-full border border-black" />
               )}
             </View>
 

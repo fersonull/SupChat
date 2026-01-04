@@ -3,6 +3,7 @@ import { createDrawerNavigator } from '@react-navigation/drawer';
 import BottomTabNavigator from './BottomTabNavigator';
 import DrawerNav from '../components/DrawerNav';
 import RequestsStack from './stacks/RequestStack';
+import ArchiveStack from './stacks/ArchiveStack';
 
 const Drawer = createDrawerNavigator();
 
@@ -25,10 +26,10 @@ export default function DrawerNavigator() {
       {/* Uncomment these when you add other stacks */}
       {/*
       <Drawer.Screen name="Settings" component={SettingsStack} />
-      <Drawer.Screen name="Archive" component={ArchiveStack} />
       */}
-      <Drawer.Screen name="Friend Requests" component={RequestsStack} />
-      <Drawer.Screen name="Message Requests" component={RequestsStack} />
+      {/* <Drawer.Screen name="Friend Requests" component={RequestsStack} /> */}
+      <Drawer.Screen name="Archive" component={ArchiveStack} />
+      <Drawer.Screen name="Requests" component={RequestsStack} />
     </Drawer.Navigator>
   );
 }
