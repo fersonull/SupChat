@@ -8,7 +8,7 @@ const Stack = createNativeStackNavigator();
 export default function NotificationsStack() {
   return (
     <Stack.Navigator screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="Notifications" component={Notifications} />
+      <Stack.Screen name="Notif" component={Notifications} />
     </Stack.Navigator>
   );
 }

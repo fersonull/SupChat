@@ -5,7 +5,6 @@ import { peopleYouMayKnowData } from '../../data/peopleYouMayKnowData';
 export default function PeopleYouMayKnow() {
   return (
     <View className="mt-4 flex-1">
-      {/* Section Title */}
       <Text className="text-gray-400 px-3 mb-2 font-bold text-sm">
         People You May Know
       </Text>

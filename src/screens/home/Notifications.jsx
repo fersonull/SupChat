@@ -1,4 +1,4 @@
-import { View, Text, TouchableOpacity } from 'react-native';
+import { View, Text, TouchableOpacity, ScrollView } from 'react-native';
 import React from 'react';
 import Header from '../../components/Header';
 import { MessageCircleMore } from 'lucide-react-native';
@@ -9,7 +9,7 @@ export default function Notifications() {
   const navigation = useNavigation();
 
   return (
-    <View className="flex-1 bg-black">
+    <ScrollView className="flex-1 bg-black" showsVerticalScrollIndicator={true}>
       <Header title="Notifications" />
 
       <View className="flex-1 px-3 py-2">
@@ -39,9 +39,11 @@ export default function Notifications() {
 
           <Text className="text-gray-400 text-xs">Nov 8</Text>
         </TouchableOpacity>
+
         <PeopleYouMayKnow />
+        
       </View>
 
-    </View>
+    </ScrollView>
   );
 }

@@ -1,24 +1,34 @@
-// src/navigation/DrawerNavigator.jsx
 import React from 'react';
 import { createDrawerNavigator } from '@react-navigation/drawer';
-
 import BottomTabNavigator from './BottomTabNavigator';
-// import SettingsStack from './stacks/SettingsStack';
-// import RequestsStack from './stacks/RequestsStack';
-// import ArchiveStack from './stacks/ArchiveStack';
+import DrawerNav from '../components/DrawerNav';
+import RequestsStack from './stacks/RequestStack';
 
 const Drawer = createDrawerNavigator();
 
 export default function DrawerNavigator() {
   return (
-    <Drawer.Navigator screenOptions={{ headerShown: false }}>
+    <Drawer.Navigator
+      screenOptions={{
+        headerShown: false,
+        drawerStyle: {
+          backgroundColor: '#1C1C1E',
+          width: 250,
+        },
+        drawerActiveTintColor: '#FF5280', 
+        drawerInactiveTintColor: '#ccc', 
+      }}
+      drawerContent={(props) => <DrawerNav {...props} />}
+    >
       <Drawer.Screen name="Home" component={BottomTabNavigator} />
 
-      {/* <Drawer.Screen name="Settings" component={SettingsStack} />
-      <Drawer.Screen name="Message Requests" component={RequestsStack} />
+      {/* Uncomment these when you add other stacks */}
+      {/*
+      <Drawer.Screen name="Settings" component={SettingsStack} />
       <Drawer.Screen name="Archive" component={ArchiveStack} />
-      <Drawer.Screen name="Friend Requests" component={RequestsStack} /> */}
-
+      */}
+      <Drawer.Screen name="Friend Requests" component={RequestsStack} />
+      <Drawer.Screen name="Message Requests" component={RequestsStack} />
     </Drawer.Navigator>
   );
 }
