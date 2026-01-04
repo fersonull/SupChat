@@ -25,7 +25,7 @@ export default function DrawerNav({ navigation }) {
                     >
                         <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
 
-                            <Settings size={22} color="#0A84FF" />
+                            <Settings size={22} color="#ffff" />
                         </View>
                         <Text className="text-white font-semibold text-base ml-2">Settings</Text>
                     </TouchableOpacity>
@@ -42,7 +42,7 @@ export default function DrawerNav({ navigation }) {
                         onPress={() => navigation.navigate('Message Requests')}
                     >
                         <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
-                            <MessageCircleMore size={22} color="#0A84FF" />
+                            <MessageCircleMore size={22} color="#ffff" />
                         </View>
                         <Text className="text-white text-base ml-2 font-semibold">
                             Message Requests
@@ -55,7 +55,7 @@ export default function DrawerNav({ navigation }) {
                         onPress={() => console.log('Archive Pressed')}
                     >
                         <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
-                            <Archive size={22} color="#0A84FF" />
+                            <Archive size={22} color="#ffff" />
                         </View>
                         <Text className="text-white text-base ml-2 font-semibold ">Archive</Text>
                     </TouchableOpacity>
@@ -73,7 +73,7 @@ export default function DrawerNav({ navigation }) {
                     onPress={() => navigation.navigate('Friend Requests')}
                 >
                     <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
-                        <Users size={22} color="#0A84FF" />
+                        <Users size={22} color="#ffff" />
                     </View>
                     <Text className="text-white text-base ml-2 font-semibold ">Friend Request</Text>
                 </TouchableOpacity>

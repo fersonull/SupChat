@@ -1,0 +1,34 @@
+import { View, Text, Image, TouchableOpacity, ScrollView } from 'react-native';
+import React from 'react';
+import { listMessageReqData } from '../../data/ListMessageReqData';
+
+export default function ListMessReq({ navigation }) {
+  return (
+    <ScrollView className="mt-4 px-3" contentContainerStyle={{ paddingBottom: 30 }}>
+      {listMessageReqData.map((item) => (
+        <TouchableOpacity
+          key={item.id}
+          className="flex-row items-center p-3 rounded-xl mb-3"
+          activeOpacity={0.7}
+          onPress={() => console.log(`Open chat with ${item.name}`)}
+        >
+          <Image
+            source={item.avatar}
+            className="w-12 h-12 rounded-full mr-4"
+          />
+
+          <View className="flex-1">
+            <Text className="text-white font-semibold">{item.name}</Text>
+            <Text
+              className={`text-sm ${item.isRead ? 'text-gray-400' : 'text-white font-semibold'}`}
+            >
+              {item.message}
+            </Text>
+          </View>
+
+          <Text className="text-gray-400 text-xs ml-2">{item.time}</Text>
+        </TouchableOpacity>
+      ))}
+    </ScrollView>
+  );
+}
