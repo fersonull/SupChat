@@ -33,7 +33,7 @@ export default function ChatListComponent({ data, onArchive, onDelete }) {
         item.name,
         'Choose an action',
         [
-          { text: 'Archive', onPress: () => onArchive(item) }, // same as delete
+          { text: 'Archive', onPress: () => onArchive(item) }, 
           { text: 'Delete', style: 'destructive', onPress: () => onDelete(item.id) },
           { text: 'Cancel', style: 'cancel' },
         ]
@@ -49,6 +49,8 @@ export default function ChatListComponent({ data, onArchive, onDelete }) {
         navigation.navigate('ChatRoom', {
           userId: item.id,
           name: item.name,
+          avatar: item.avatar,
+           lastMessage: item.lastMessage,
         })
       }
       onLongPress={() => handleLongPress(item)}

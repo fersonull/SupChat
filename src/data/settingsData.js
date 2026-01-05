@@ -1,7 +1,5 @@
-// settingsData.js
 
 export const settingsData = [
-  // 🔹 Account Section
   {
     id: '1',
     section: 'Account',
@@ -27,7 +25,6 @@ export const settingsData = [
     type: 'link',
   },
 
-  // 🔹 Privacy & Security Section
   {
     id: '5',
     section: 'Privacy & Security',
@@ -47,7 +44,6 @@ export const settingsData = [
     type: 'link',
   },
 
-  // 🔹 Notifications Section
   {
     id: '8',
     section: 'Notifications',
@@ -67,7 +63,6 @@ export const settingsData = [
     type: 'toggle',
   },
 
-  // 🔹 Data & Storage Section
   {
     id: '11',
     section: 'Data & Storage',
@@ -87,7 +82,6 @@ export const settingsData = [
     type: 'link',
   },
 
-  // 🔹 App Appearance Section
   {
     id: '14',
     section: 'App Appearance',
@@ -101,7 +95,6 @@ export const settingsData = [
     type: 'link',
   },
 
-  // 🔹 Support & Info Section
   {
     id: '16',
     section: 'Support & Info',

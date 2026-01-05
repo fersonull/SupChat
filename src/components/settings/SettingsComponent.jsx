@@ -1,13 +1,11 @@
-// SettingsComponent.jsx
 import React, { useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, Switch } from 'react-native';
 import { settingsData } from '../../data/settingsData';
 
 export default function SettingsComponent() {
-    // Keep track of toggle states dynamically
     const [toggleStates, setToggleStates] = useState(
         settingsData.reduce((acc, item) => {
-            if (item.type === 'toggle') acc[item.id] = true; // default ON
+            if (item.type === 'toggle') acc[item.id] = true; 
             return acc;
         }, {})
     );
@@ -16,7 +14,6 @@ export default function SettingsComponent() {
         setToggleStates(prev => ({ ...prev, [id]: !prev[id] }));
     };
 
-    // Group items by section
     const grouped = settingsData.reduce((acc, item) => {
         if (!acc[item.section]) acc[item.section] = [];
         acc[item.section].push(item);
@@ -46,7 +43,7 @@ export default function SettingsComponent() {
                                     value={toggleStates[item.id]}
                                     onValueChange={() => handleToggle(item.id)}
                                     trackColor={{ false: '#767577', true: '#3b82f6' }}
-                                    thumbColor={toggleStates[item.id] ? '#fff' : '#f4f3f4'}
+                                    thumbColor={toggleStates[item.id] ? '#ffff' : '#f4f3f4'}
                                 />
                             )}
                         </View>
