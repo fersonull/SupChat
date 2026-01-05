@@ -20,9 +20,8 @@ export default function Login() {
                 </View>
                 <Text className="text-white text-center mb-10 text-xl font-bold">Login in with your phone number or email</Text>
                 <View className="mb-5">
-                    {/* <Text className="font-outfitBold text-white mb-2">Email</Text> */}
                     <TextInput
-                        className="border border-gray-400 p-4 rounded-xl text-black"
+                        className="border border-gray-400 p-4 rounded-xl text-white"
                         placeholder="Phone number or email"
                         placeholderTextColor="#9CA3AF"
                         autoCapitalize="none"
@@ -31,9 +30,8 @@ export default function Login() {
                 </View>
 
                 <View className="mb-4">
-                    {/* <Text className="font-outfitBold text-white mb-2">Password</Text> */}
                     <TextInput
-                        className="border border-gray-400 p-4 rounded-xl text-black"
+                        className="border border-gray-400 p-4 rounded-xl text-white"
                         placeholder="Password"
                         placeholderTextColor="#9CA3AF"
                         secureTextEntry
@@ -51,15 +49,14 @@ export default function Login() {
                 </View>
 
                 <TouchableOpacity className="bg-[#00B2FF] p-4 rounded-xl mt-2"
-                onPress ={() => navigation.replace('MainApp')}>
+                    onPress={() => navigation.replace('MainApp')}>
                     <Text className="text-white font-bold text-center text-lg">Login</Text>
-                </TouchableOpacity> 
+                </TouchableOpacity>
 
-                {/* <TouchableOpacity className="bg-[#00B2FF] p-4 rounded-xl mt-2"
-                onPress ={() => navigation.navigate('Home')}>
-                    <Text className="text-white font-bold text-center text-lg">Register</Text>
-                </TouchableOpacity> */}
             </View>
+            <TouchableOpacity onPress={() => navigation.navigate('Register')}>
+                <Text className='text-white text-center'>Don't have an account? Register</Text>
+            </TouchableOpacity>
         </View>
     );
 }
