@@ -6,8 +6,8 @@ const Stack = createNativeStackNavigator();
 
 export default function SettingsStack() {
   return (
-    <Stack.Navigator>
-      <Stack.Screen name="Settings" component={Settings} />
+    <Stack.Navigator screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="Setting" component={Settings} />
     </Stack.Navigator>
   );
 }

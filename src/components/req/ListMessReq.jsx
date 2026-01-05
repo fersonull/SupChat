@@ -1,16 +1,36 @@
-import { View, Text, Image, TouchableOpacity, ScrollView } from 'react-native';
-import React from 'react';
+import { View, Text, Image, TouchableOpacity, ScrollView, Alert } from 'react-native';
+import React, { useState } from 'react';
 import { listMessageReqData } from '../../data/ListMessageReqData';
 
 export default function ListMessReq({ navigation }) {
+  const [messages, setMessages] = useState(listMessageReqData);
+
+  const handleLongPress = (itemId) => {
+    Alert.alert(
+      'Delete Message Request',
+      'Do you want to delete this message request?',
+      [
+        { text: 'Cancel', style: 'cancel' },
+        {
+          text: 'Delete',
+          style: 'destructive',
+          onPress: () => {
+            setMessages(prev => prev.filter(item => item.id !== itemId));
+          },
+        },
+      ]
+    );
+  };
+
   return (
     <ScrollView className="mt-4 px-3" contentContainerStyle={{ paddingBottom: 30 }}>
-      {listMessageReqData.map((item) => (
+      {messages.map((item) => (
         <TouchableOpacity
           key={item.id}
           className="flex-row items-center p-3 rounded-xl mb-3"
           activeOpacity={0.7}
           onPress={() => console.log(`Open chat with ${item.name}`)}
+          onLongPress={() => handleLongPress(item.id)} 
         >
           <Image
             source={item.avatar}

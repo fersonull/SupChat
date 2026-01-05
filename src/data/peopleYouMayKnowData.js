@@ -24,8 +24,8 @@ export const peopleYouMayKnowData = [
     id: 4,
     name: 'Emily Davis',
     mutualFriends: 2,
-    isOnline: true,
-    image: require('../assets/pictures/p4.jpg'),
+    isOnline: false,
+    image: require('../assets/pictures/p3.jpg'),
   },
   {
     id: 5,

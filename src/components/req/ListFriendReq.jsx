@@ -1,47 +1,74 @@
-import { View, Text, ScrollView, TouchableOpacity, Image, Alert, Pressable } from 'react-native';
-import React from 'react';
+import { View, Text, ScrollView, TouchableOpacity, Image, Alert } from 'react-native';
+import React, { useState } from 'react';
 import { listFriendReqData } from '../../data/listFriendReqData';
 
-export default function ListFriendReq({ navigation }) {
-    return (
-        <ScrollView className="h-screen bg-black px-3 pt-5">
+export default function ListFriendReq() {
+    const [requests, setRequests] = useState(listFriendReqData);
 
+    const handleRespond = (id, name) => {
+        Alert.alert(
+            'Friend Request',
+            `You have accepted ${name}'s friend request.`,
+            [
+                {
+                    text: 'OK',
+                    onPress: () => {
+                        setRequests(prev =>
+                            prev.filter(friend => friend.id !== id)
+                        );
+                    }
+                }
+            ]
+        );
+    };
+
+    return (
+        <ScrollView className="bg-black px-3 pt-5">
             <Text className="text-gray-400 text-sm mb-4 text-center">
-                Here are people who have sent you friend requests. Tap to view their profile or accept.
+                Here are people who have sent you friend requests.
             </Text>
 
-            <View className="mb-16"> 
-                {listFriendReqData.map((friend, index) => (
+            <View className="mb-16">
+                {requests.map((friend, index) => (
                     <View key={friend.id}>
-                        <TouchableOpacity
-                            className="flex-row items-center p-3"
-                            activeOpacity={0.7}
-                            onPress={() => console.log(`Open profile of ${friend.name}`)}
-                        >
+                        <View className="flex-row items-center p-3">
                             <Image
                                 source={friend.avatar}
                                 className="w-12 h-12 rounded-full mr-4"
                             />
+
                             <View className="flex-1">
-                                <Text className="text-white font-semibold">{friend.name}</Text>  
+                                <Text className="text-white font-semibold">
+                                    {friend.name}
+                                </Text>
                                 <Text className="text-gray-400 text-sm">
                                     {friend.mutualFriends} mutual friends
                                 </Text>
                             </View>
 
-                            <Pressable
+                            <TouchableOpacity
                                 className="bg-blue-500 px-4 py-2 rounded-full"
-                                onPress={() => Alert.alert('Friend Request', `You have accepted ${friend.name}'s friend request.`)}
+                                onPress={() =>
+                                    handleRespond(friend.id, friend.name)
+                                }
                             >
-                                <Text className="text-white text-xs font-bold">Respond</Text>
-                            </Pressable>
-                        </TouchableOpacity>
+                                <Text className="text-white text-xs font-bold">
+                                    Respond
+                                </Text>
+                            </TouchableOpacity>
+                        </View>
 
-                        {index !== listFriendReqData.length - 1 && (
+                        {index !== requests.length - 1 && (
                             <View className="border-b border-gray-700 mx-3" />
                         )}
                     </View>
                 ))}
+
+                {requests.length === 0 && (
+                    <Text className="text-gray-500 text-center mt-10">
+                        No friend requests 
+                    </Text>
+                )}
             </View>
         </ScrollView>
     );

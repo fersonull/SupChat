@@ -1,6 +1,7 @@
 import { View, Text, ScrollView, TouchableOpacity } from 'react-native'
 import React from 'react'
 import { ArrowLeft } from 'lucide-react-native';
+import ArchiveComponent from '../../components/archives/ArchiveComponent';
 
 export default function Archive({ navigation }) {
     return (
@@ -19,6 +20,8 @@ export default function Archive({ navigation }) {
             <Text className="text-white text-xl font-bold mb-2 text-center">
                 Archive
             </Text>
+
+            <ArchiveComponent />
 
 
         </ScrollView>

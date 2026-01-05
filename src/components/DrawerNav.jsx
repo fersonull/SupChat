@@ -21,7 +21,7 @@ export default function DrawerNav({ navigation }) {
                     <TouchableOpacity
                         className="flex-row items-center h-12 px-4 mb-5  rounded-xl "
                         activeOpacity={0.7}
-                        onPress={() => console.log('Settings Pressed')}
+                        onPress={() => navigation.navigate('Settings')}
                     >
                         <View className="w-10 items-center bg-[#2C2C2E] rounded-xl h-10 justify-center">
 
