@@ -1,9 +1,14 @@
 import React from 'react';
 import { View, Text, Image, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
-import { storyBarData } from '../../data/storyBarData';
+import storyBarDataJson from '../../data/storyBarData.json';
 import { Plus } from 'lucide-react-native';
 
 export default function StoryBar() {
+  const storyBarData = storyBarDataJson.map(story => ({
+    ...story,
+    image: require(`../../data/${story.image}`)
+  }));
+
   return (
     <View style={styles.container}>
       <ScrollView horizontal showsHorizontalScrollIndicator={false}>

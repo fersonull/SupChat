@@ -1,8 +1,13 @@
 import { View, Text, Image, TouchableOpacity, ScrollView, Alert } from 'react-native';
 import React, { useState } from 'react';
-import { listMessageReqData } from '../../data/ListMessageReqData';
+import listMessageReqDataJson from '../../data/ListMessageReqData.json';
 
 export default function ListMessReq({ navigation }) {
+  const listMessageReqData = listMessageReqDataJson.map(msg => ({
+    ...msg,
+    avatar: require(`../../data/${msg.avatar}`)
+  }));
+
   const [messages, setMessages] = useState(listMessageReqData);
 
   const handleLongPress = (itemId) => {

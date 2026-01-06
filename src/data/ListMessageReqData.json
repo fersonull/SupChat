@@ -1,0 +1,106 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "message": "Hey! How are you?",
+    "time": "2h ago",
+    "avatar": "../assets/pictures/1.jpg",
+    "isRead": false
+  },
+  {
+    "id": "2",
+    "name": "Jane Smith",
+    "message": "Are we still on for tomorrow?",
+    "time": "1h ago",
+    "avatar": "../assets/pictures/2.jpg",
+    "isRead": false
+  },
+  {
+    "id": "3",
+    "name": "Mike Johnson",
+    "message": "Check out this cool link!",
+    "time": "30m ago",
+    "avatar": "../assets/pictures/3.jpg",
+    "isRead": true
+  },
+  {
+    "id": "4",
+    "name": "Emily Davis",
+    "message": "Can you send me the files?",
+    "time": "10m ago",
+    "avatar": "../assets/pictures/4.jpg",
+    "isRead": false
+  },
+  {
+    "id": "5",
+    "name": "David Wilson",
+    "message": "Let's catch up soon!",
+    "time": "5m ago",
+    "avatar": "../assets/pictures/5.jpg",
+    "isRead": true
+  },
+  {
+    "id": "6",
+    "name": "Sarah Brown",
+    "message": "Happy Birthday!",
+    "time": "Just now",
+    "avatar": "../assets/pictures/6.jpg",
+    "isRead": false
+  },
+  {
+    "id": "7",
+    "name": "Chris Lee",
+    "message": "Got it, thanks!",
+    "time": "Yesterday",
+    "avatar": "../assets/pictures/7.jpg",
+    "isRead": false
+  },
+  {
+    "id": "8",
+    "name": "Anna Kim",
+    "message": "See you at the meeting.",
+    "time": "2 days ago",
+    "avatar": "../assets/pictures/8.jpg",
+    "isRead": false
+  },
+  {
+    "id": "9",
+    "name": "Tom Harris",
+    "message": "Thanks for your help!",
+    "time": "3 days ago",
+    "avatar": "../assets/pictures/9.jpg",
+    "isRead": true
+  },
+  {
+    "id": "10",
+    "name": "Laura Martinez",
+    "message": "Let me know when you're free.",
+    "time": "Last week",
+    "avatar": "../assets/pictures/10.jpg",
+    "isRead": false
+  },
+  {
+    "id": "11",
+    "name": "James Garcia",
+    "message": "Congratulations on your promotion!",
+    "time": "Last week",
+    "avatar": "../assets/pictures/p1.jpg",
+    "isRead": true
+  },
+  {
+    "id": "12",
+    "name": "Olivia Rodriguez",
+    "message": "Can we reschedule our meeting?",
+    "time": "2 weeks ago",
+    "avatar": "../assets/pictures/p2.jpg",
+    "isRead": false
+  },
+  {
+    "id": "13",
+    "name": "Daniel Martinez",
+    "message": "I enjoyed our last conversation.",
+    "time": "2 weeks ago",
+    "avatar": "../assets/pictures/p3.jpg",
+    "isRead": true
+  }
+]

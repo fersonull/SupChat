@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "Alex",
+    "image": "../assets/pictures/1.jpg",
+    "isSeen": false
+  },
+  {
+    "id": "2",
+    "name": "Bob",
+    "image": "../assets/pictures/2.jpg",
+    "isSeen": true
+  },
+  {
+    "id": "3",
+    "name": "Charlie",
+    "image": "../assets/pictures/3.jpg",
+    "isSeen": false
+  },
+  {
+    "id": "4",
+    "name": "Dexter",
+    "image": "../assets/pictures/4.jpg",
+    "isSeen": true
+  },
+  {
+    "id": "5",
+    "name": "Ethan",
+    "image": "../assets/pictures/5.jpg",
+    "isSeen": false
+  },
+  {
+    "id": "6",
+    "name": "Fiona",
+    "image": "../assets/pictures/6.jpg",
+    "isSeen": false
+  },
+  {
+    "id": "7",
+    "name": "Gabriel",
+    "image": "../assets/pictures/7.jpg",
+    "isSeen": true
+  },
+  {
+    "id": "8",
+    "name": "John",
+    "image": "../assets/pictures/8.jpg",
+    "isSeen": false
+  },
+  {
+    "id": "9",
+    "name": "Ia",
+    "image": "../assets/pictures/9.jpg",
+    "isSeen": true
+  },
+  {
+    "id": "10",
+    "name": "Jasmine",
+    "image": "../assets/pictures/10.jpg",
+    "isSeen": false
+  }
+]

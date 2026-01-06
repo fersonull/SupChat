@@ -3,9 +3,14 @@ import { View, TextInput } from 'react-native';
 import StoryBar from '../../components/chats/StoryBar';
 import Header from '../../components/Header';
 import ChatListComponent from '../../components/chats/ChatListComponent';
-import { chatListData } from '../../data/chatListData';
+import chatListDataJson from '../../data/chatListData.json';
 
 export default function ChatList() {
+  const chatListData = chatListDataJson.map(chat => ({
+    ...chat,
+    avatar: require(`../../data/${chat.avatar}`)
+  }));
+
   const [chats, setChats] = useState(chatListData);
   const [searchText, setSearchText] = useState('');
 
