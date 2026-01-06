@@ -1,11 +1,12 @@
 import { View, Text, Image, TouchableOpacity, ScrollView, Alert } from 'react-native';
 import React, { useState } from 'react';
 import listMessageReqDataJson from '../../data/ListMessageReqData.json';
+import { imageMap } from '../../data/imageMap';
 
 export default function ListMessReq({ navigation }) {
   const listMessageReqData = listMessageReqDataJson.map(msg => ({
     ...msg,
-    avatar: require(`../../data/${msg.avatar}`)
+    avatar: imageMap[msg.avatar]
   }));
 
   const [messages, setMessages] = useState(listMessageReqData);

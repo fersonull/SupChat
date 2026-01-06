@@ -1,11 +1,12 @@
 import { View, Text, ScrollView, Image, TouchableOpacity } from 'react-native';
 import React from 'react';
 import archiveDataJson from '../../data/archiveData.json';
+import { imageMap } from '../../data/imageMap';
 
 export default function ArchiveComponent() {
   const archiveData = archiveDataJson.map(item => ({
     ...item,
-    picture: require(`../../data/${item.picture}`)
+    picture: imageMap[item.picture]
   }));
 
   const filterByType = (type) => archiveData.filter(item => item.type === type);
