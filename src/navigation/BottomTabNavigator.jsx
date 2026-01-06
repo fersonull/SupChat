@@ -3,7 +3,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import ChatStack from './stacks/ChatStack';
 import NotificationStack from './stacks/NotificationsStack';
 import { MessageCircle, Bell } from 'lucide-react-native';
-import { chatListData } from '../data/chatListData';
+import chatListData from '../data/chatListData.json';
 
 const Tab = createBottomTabNavigator();
 

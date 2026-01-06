@@ -1,8 +1,14 @@
 import { View, Text, ScrollView, TouchableOpacity, Image, Alert } from 'react-native';
 import React, { useState } from 'react';
-import { listFriendReqData } from '../../data/listFriendReqData';
+import listFriendReqDataJson from '../../data/listFriendReqData.json';
+import { imageMap } from '../../data/imageMap';
 
 export default function ListFriendReq() {
+    const listFriendReqData = listFriendReqDataJson.map(friend => ({
+        ...friend,
+        avatar: imageMap[friend.avatar]
+    }));
+
     const [requests, setRequests] = useState(listFriendReqData);
 
     const handleRespond = (id, name) => {

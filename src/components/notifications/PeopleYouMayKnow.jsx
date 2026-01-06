@@ -1,8 +1,14 @@
 import { View, Text, Image, TouchableOpacity, ScrollView, Alert } from 'react-native';
 import React, { useState } from 'react';
-import { peopleYouMayKnowData } from '../../data/peopleYouMayKnowData';
+import peopleYouMayKnowDataJson from '../../data/peopleYouMayKnowData.json';
+import { imageMap } from '../../data/imageMap';
 
 export default function PeopleYouMayKnow() {
+  const peopleYouMayKnowData = peopleYouMayKnowDataJson.map(person => ({
+    ...person,
+    image: imageMap[person.image]
+  }));
+
   const [people, setPeople] = useState(peopleYouMayKnowData);
 
   const handleAddFriend = (id, name) => {

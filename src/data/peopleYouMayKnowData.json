@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "mutualFriends": 5,
+    "isOnline": true,
+    "image": "../assets/pictures/p1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "mutualFriends": 3,
+    "isOnline": false,
+    "image": "../assets/pictures/p2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Alex Johnson",
+    "mutualFriends": 8,
+    "isOnline": true,
+    "image": "../assets/pictures/p3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Emily Davis",
+    "mutualFriends": 2,
+    "isOnline": false,
+    "image": "../assets/pictures/p3.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Michael Brown",
+    "mutualFriends": 6,
+    "isOnline": false,
+    "image": "../assets/pictures/1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Sarah Wilson",
+    "mutualFriends": 4,
+    "isOnline": true,
+    "image": "../assets/pictures/2.jpg"
+  },
+  {
+    "id": 7,
+    "name": "David Lee",
+    "mutualFriends": 7,
+    "isOnline": false,
+    "image": "../assets/pictures/3.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Olivia Martinez",
+    "mutualFriends": 5,
+    "isOnline": true,
+    "image": "../assets/pictures/4.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Daniel Kim",
+    "mutualFriends": 3,
+    "isOnline": false,
+    "image": "../assets/pictures/5.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Sophia Hernandez",
+    "mutualFriends": 2,
+    "isOnline": true,
+    "image": "../assets/pictures/6.jpg"
+  },
+  {
+    "id": 11,
+    "name": "James Clark",
+    "mutualFriends": 6,
+    "isOnline": false,
+    "image": "../assets/pictures/7.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Mia Lewis",
+    "mutualFriends": 4,
+    "isOnline": true,
+    "image": "../assets/pictures/8.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Ethan Walker",
+    "mutualFriends": 7,
+    "isOnline": true,
+    "image": "../assets/pictures/9.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Ava Hall",
+    "mutualFriends": 5,
+    "isOnline": false,
+    "image": "../assets/pictures/10.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Liam Allen",
+    "mutualFriends": 3,
+    "isOnline": true,
+    "image": "../assets/pictures/1.jpg"
+  }
+]

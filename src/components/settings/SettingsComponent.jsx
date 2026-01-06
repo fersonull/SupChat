@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, Switch } from 'react-native';
-import { settingsData } from '../../data/settingsData';
+import settingsData from '../../data/settingsData.json';
 
 export default function SettingsComponent() {
     const [toggleStates, setToggleStates] = useState(
